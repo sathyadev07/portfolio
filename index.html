@@ -227,12 +227,15 @@
           <p><strong>Material:</strong> 7075-T6 aluminum</p>
         </div>
         <ul class="detail-text">
-          <li>Executed static structural FEA on the rear upright &amp; hub group targeting SF 1.5; optimized rib topology &amp; fillet radii against localized stress concentrations to reduce suspension bracket compliance from 0.079 in. to under 0.02 in.</li>
-          <li>Ran static structural FEA on the rear upright and hub group, then reworked stiffener and fillet geometry against the stress peaks and 2 mm deflections it exposed, and pulled dead weight out of near-zero-stress areas.</li>
-          <li>Resolved stress propagation issues in Ansys via strain-energy study &amp; first principles calculation; identified bonded contacts as an issue &amp; switched to frictionless contacts on specific interfaces for correct stress propagation &amp; deformation.</li>
-          <li>Ran mesh convergence studies to produce highest fidelity results on max cornering, accel, &amp; combined tire contact patch cases to verify previous studies and geometry modifications.</li>
-          <li>Enhanced lumped-parameter battery thermal model accuracy by calculating effective thermal conductivities from empirical literature &amp; test datasets, replacing uniform isotropic cell assumptions to increase thermal simulation fidelity.</li>
-          <li>Detailed 2D production drawings for rear upright assemblies, applying ISO P7 interference limits &amp; ISO H8 transition fit on 3.937 in. &amp; 4.528 in. nominal bearing seats (&minus;0.0009 in. / &minus;0.0022 in. &amp; +0.002 in. / 0 in.) to maintain a press fit for SKF 61818 bearings across operating thermal ranges in 7075-T6 aluminum.</li>
+          <li>Designed rear upright &amp; planet carrier for 2027 outrunner drivetrain in NX, cutting weight 32% (1.76 lbs) while maintaining rigid suspension joints &amp; matching carrier geometry to front carriers to standardize CNC setups &amp; toolpaths</li>
+          <li>Built a nonlinear Ansys FEA model for the unvalidated outrunner hub and upright assembly, resolving ovaling prior to applying cornering, acceleration, and worst-case bolt-shear contact patch loads; validated the floating ring gear-to-hub spline interface via first principles hand-calcs</li>
+          <li>Optimized upright rib &amp; fillet topology across combined tire load cases, cutting bracket compliance by 75% (from 0.079 in. to under 0.020 in.) while maintaining a 1.5 minimum safety factor;</li>
+          <li>Executed fully reversed (R = −1) Soderberg fatigue analysis on the 7075-T6 aluminum wheel hub incorporating bearing interference pre-stress to prevent early fatigue failure across the vehicle lifecycle</li>
+          <li>Manually machined and prepared hub stock, upright stock, plate adapter stock before initial CNC operations</li>
+          <li>Detailed 2D production drawings for rear upright assemblies; applied ISO P7/H8 fits on 3.937 in. and 4.528 in. bearing seats to maintain SKF 61818 press fit across full operating thermal range in 7075-T6 aluminum</li>
+          <li>Cut wheel-upright machining time 50% by reworking the toolpaths from 3-axis to 5-axis CNC milling, then built the fixture plate that locates and holds the upright through the remaining 3-axis production runs</li>
+          <li>Single-point bored 3.937 in. &amp; 4.528 in. bearing seats on a manual vertical knee mill using an adjustable micrometer boring head; verified bore roundness and diameter within 0.001 in. via telescoping gauge &amp; micrometer</li>
+          <li>Turned 8620 alloy steel gear blanks on manual lathes prior to external gear wire EDM, holding minimum outside diameters and a face width tolerance of ±0.004 in. to meet required gear contact area &amp; expected lifespan</li>
         </ul>
         <div class="detail-media-grid">
           <figure><img src="assets/images/rear-upright.png" width="532" height="754" alt="2027 rear wheel upright" loading="lazy" decoding="async"><figcaption>2027 rear wheel upright</figcaption></figure>
