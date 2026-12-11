@@ -9,8 +9,8 @@ export const COPY = {
   "full lifecycle of hardware—taking a part all the way from first-principles "+
   "structural mechanics and optimization, through GD&T and CAM, straight to "+
   "the machining table and a finished product. \n\nFrom medevac helicopters to electric" +
-  "vehicles, I’m focused on building things that genuinely help people and the planet." +
-  "With that said, enjoy peeking at my work!",
+  " vehicles, I’m focused on building things that genuinely help people and the planet." +
+  " With that said, enjoy peeking at my work!",
   "contactHeading": "GET IN TOUCH",
   "contactBody": "",
   "email": "sathyadevarajan07@gmail.com",
